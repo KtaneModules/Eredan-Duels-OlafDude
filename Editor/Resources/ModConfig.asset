@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
+  m_Name: ModConfig
+  m_EditorClassIdentifier: 
+  id: eredanDuels
+  title: Eredan Duels
+  author: ItsOlafDude
+  description: "Eredan Duels \nBy ItsOlafDude\n\n\"May Guem's light shine upon you.\"\n\nNote:
+    This module uses small text, so it is highly recommended to also use the Camera
+    Zoom mod if not already installed.\n\nHeavily inspired by Feerik Games' Eredan
+    Arena. Kinda PTW but still has charm.\n\nManual will soon be available on the
+    Repo. "
+  version: 1.0
+  outputFolder: build
+  previewImage: {fileID: 2800000, guid: 2950ce874b9890549afc7c3bf188a45a, type: 3}
